@@ -1,7 +1,5 @@
 Here is the RxJS [Operator Decision Tree](https://rxjs.dev/operator-decision-tree) modelled using [JamieMason/self-help](https://github.com/JamieMason/self-help).
 
-At the time of writing, GitHub's styling for nested [`<details>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details) Elements suits this use case poorly, but you can feed Markdown into _anything_ (notably [Gatsby](https://www.gatsbyjs.org/) or [Jekyll](https://jekyllrb.com/)) and create something useful which looks nice as well. Hopefully GitHub's styling can be improved and these kinds of Interactive Guides might become more common in project READMEs.
-
 ***
 
 <ul><ul><li><details><summary>I have one existing Observable, and</summary><ul><ul><li><details><summary>I want to change each emitted value</summary><ul><ul><li><details><summary>to be a constant value</summary><ul><ul>
